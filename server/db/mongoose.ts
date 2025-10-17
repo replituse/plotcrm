@@ -1,6 +1,10 @@
 import mongoose from "mongoose";
 
-const MONGO_URI = process.env.MONGO_URI || "mongodb+srv://raneaniket23_db_user:HGCXB9ffo9oHhK6p@plotcrm.xbtlios.mongodb.net/?retryWrites=true&w=majority&appName=PLOTCRM";
+const MONGO_URI = process.env.MONGO_URI;
+
+if (!MONGO_URI) {
+  throw new Error("MONGO_URI environment variable is required");
+}
 
 export async function connectDB() {
   try {
