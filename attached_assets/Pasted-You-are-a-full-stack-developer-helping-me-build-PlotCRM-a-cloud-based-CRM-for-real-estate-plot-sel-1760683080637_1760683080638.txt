@@ -1,0 +1,169 @@
+You are a full-stack developer helping me build PlotCRM — a cloud-based CRM for real estate plot-selling companies.
+
+🛠 Tech Stack:
+
+Frontend: React (with Tailwind CSS)
+
+Backend: Node.js + Express.js
+
+Database: MongoDB Atlas (using Mongoose)
+
+Authentication: JWT + bcrypt
+
+File Uploads: Multer (for uploading KYC documents)
+
+dotenv: for securely managing environment variables
+
+🔒 Use this MongoDB URI (no local DB):
+
+mongodb+srv://raneaniket23_db_user:HGCXB9ffo9oHhK6p@plotcrm.xbtlios.mongodb.net/?retryWrites=true&w=majority&appName=PLOTCRM
+
+🧠 Instructions:
+
+Task 1 — Initial Setup:
+
+Create a folder structure with two main folders:
+
+/backend
+
+/frontend
+
+In /backend:
+
+Setup Express server in index.js or server.js
+
+Connect to MongoDB using the URI above (placed in .env as MONGO_URI)
+
+Use Mongoose for DB models
+
+Add /models, /routes, /controllers, /middleware folders
+
+Implement user authentication using JWT & bcrypt:
+
+Register, Login, Forgot Password
+
+Store user roles: admin, sales-executive, accountant
+
+Add JWT middleware + role-based access control
+
+In /frontend:
+
+Bootstrap a React app with Tailwind CSS
+
+Add React Router
+
+Add Login page
+
+Add Dashboard page (template only)
+
+Setup AuthContext to manage JWT session from backend
+
+Make login API call and save token in localStorage or context
+
+💾 Store MongoDB URI in .env like this:
+
+MONGO_URI=mongodb+srv://raneaniket23_db_user:HGCXB9ffo9oHhK6p@plotcrm.xbtlios.mongodb.net/?retryWrites=true&w=majority&appName=PLOTCRM
+
+✅ Once setup is complete, continue building the following modules in this order:
+
+📌 Modules to Implement:
+
+User Authentication
+
+Register/Login/Forgot Password
+
+Roles: admin, sales-executive, accountant
+
+JWT-based session
+
+Middleware for role-based route protection
+
+Dashboard Module
+
+Show total counts: Leads, Plots, Sales, Payments
+
+Charts: Sales per month, Lead conversion %, Pending payments
+
+Use Chart.js or Recharts (frontend)
+
+Lead Management
+
+Lead schema: name, phone, source, status, notes
+
+Status workflow: New → Contacted → Site Visit → Negotiation → Closed
+
+Assign leads to users
+
+Lead CRUD via API
+
+Lead List UI in React
+
+Plot Management
+
+Project schema: name, location, layout image
+
+Plot schema: number, size, facing, price, status (Available/Booked/Sold)
+
+Upload layout images (optional clickable plots later)
+
+CRUD for plots
+
+Booking Module
+
+Create booking linking Customer + Plot + Project
+
+Add booking amount
+
+Generate basic receipt (PDF later)
+
+Show bookings in list/table
+
+Payment Tracking
+
+Add payments against booking
+
+Track balance & due dates
+
+Send alerts via email or SMS (Twilio integration later)
+
+Customer Management
+
+Store Aadhaar, PAN, address, phone
+
+Upload KYC documents using Multer
+
+View customer’s bookings, payments
+
+Reports Module
+
+Filter: plots by status/project
+
+Sales reports: by month, executive, project
+
+Download/export reports (CSV or PDF later)
+
+🧩 Notes:
+
+Keep the code modular and clean
+
+Use comments generously
+
+Use async/await for all DB calls
+
+Make each module its own set of controllers/routes/models
+
+Store JWT token securely in frontend
+
+Use Tailwind for quick UI prototyping
+
+Use Mongoose validations (e.g. phone required, email format, etc.)
+
+🚀 Start with Task 1 now:
+
+Setup backend & frontend structure
+
+Implement user authentication
+
+Confirm that login works via API → frontend
+
+Then I’ll ask to build “Lead Management” next
