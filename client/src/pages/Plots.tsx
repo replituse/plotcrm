@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { useQuery, useMutation } from "@tantml:parameter>
-<parameter name="queryClient">
+import { useQuery, useMutation } from "@tanstack/react-query";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { insertProjectSchema, insertPlotSchema, type InsertProject, type InsertPlot, type Project, type Plot } from "@shared/schema";
